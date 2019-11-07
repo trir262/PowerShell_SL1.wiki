@@ -1,3 +1,1 @@
-# Welcome to the PowerShell_SL1 wiki
-
-This is just a first wiki page to make it available locally. This will be updated.
+The ScienceLogic_SL1 module is an API wrapper for a ScienceLogic platform, starting to version 8.6.
